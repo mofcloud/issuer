@@ -1,0 +1,24 @@
+name: Feature request / 功能建议
+description: Something Mofis or Mof should do. 希望增加或改进的功能。
+labels: [enhancement]
+body:
+  - type: dropdown
+    id: product
+    attributes:
+      label: Product / 产品
+      options:
+        - Mofis (desktop app / 桌面端)
+        - Mof (self-hosted / 私有部署)
+        - Both / 都有
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What problem are you trying to solve? / 想解决什么问题？
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would you like to see? / 期望的做法

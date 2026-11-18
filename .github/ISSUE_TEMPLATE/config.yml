@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Guides / 使用指南
+    url: https://mofcloud.com/guides
+    about: Setup and provider guides. 安装与云厂商接入指南。
+  - name: Email support / 邮件支持
+    url: https://mofcloud.com/about#contact
+    about: Billing, licenses or anything private. 账单、授权等不便公开的问题。

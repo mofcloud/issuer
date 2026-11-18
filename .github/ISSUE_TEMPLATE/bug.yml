@@ -1,0 +1,45 @@
+name: Bug report / 问题反馈
+description: Something in Mofis or Mof isn't working. 产品出错或表现不符合预期。
+labels: [bug]
+body:
+  - type: dropdown
+    id: product
+    attributes:
+      label: Product / 产品
+      options:
+        - Mofis (desktop app / 桌面端)
+        - Mof (self-hosted / 私有部署)
+        - Website / Docs (官网 / 文档)
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Version / 版本
+      placeholder: e.g. 1.4.2
+  - type: dropdown
+    id: cloud
+    attributes:
+      label: Cloud provider / 云厂商
+      multiple: true
+      options:
+        - AWS
+        - Azure
+        - GCP
+        - Alibaba Cloud / 阿里云
+        - Tencent Cloud / 腾讯云
+        - Huawei Cloud / 华为云
+        - Volcengine / 火山引擎
+        - Other / 其他
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened? / 发生了什么？
+      description: What you did, what you expected, and what you saw instead. 操作步骤、预期结果、实际结果。
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs or screenshots / 日志或截图
+      description: Please remove access keys, account IDs and other secrets first. 请先去掉 AccessKey、账号 ID 等敏感信息。
